@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @RAVI-0XD
-- 👀 I’m interested in ...WEB DEVELOPING
-- 🌱 I’m currently learning ...JAVASCRIPT
-- 💞️ I’m looking to collaborate on ...BASIC PROJECTS
+- 👀 I’m interested in ...GAME DEVELOPMENT
+- 🌱 I’m currently learning ...C++
+- 💞️ I’m looking to collaborate on ...INTERMEDIATE PROJECTS
 - 📫 How to reach me ...MAIL ME ON - opravikumar5@gmail.com
 
 <!---
